@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "My Dashboard",
+  "version": "1.0",
+  "description": "My personal dashboard as a new tab page",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": [
+    "storage",
+    "geolocation",
+    "identity"
+  ],
+  "host_permissions": [
+    "https://*/*"
+  ],
+  "oauth2": {
+    "client_id": "YOUR_CLIENT_ID.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.readonly"
+    ]
+  }
+}
